@@ -1,0 +1,53 @@
+# ---------- 项目专属 ----------
+test/
+model/
+1208/
+.vscode/
+data/
+.obsidian/
+*.bkp
+unsloth_compiled_cache/
+knowledge/
+logs/
+
+# 训练产出物（可重新生成，无需上传）
+20260716_164407/
+benchmark/
+晨测/
+training_eval_loss.png
+
+# 个人本地配置
+.claude/
+
+# ---------- Python 缓存 ----------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# ---------- 模型权重、大文件（禁止上传GitHub） ----------
+*.bin
+*.safetensors
+*.ckpt
+checkpoint/
+output/
+model_save/
+**/*.safetensors
+
+# ---------- 虚拟环境 ----------
+venv/
+.venv/
+env/
+
+# ---------- TensorBoard日志 ----------
+runs/
+tensorboard_log/
+
+# ---------- 系统文件 ----------
+.DS_Store
+Thumbs.db
+
+# ---------- 密钥环境变量 ----------
+.env
+*.key
